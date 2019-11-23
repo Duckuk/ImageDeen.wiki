@@ -1,1 +1,0 @@
-See [usage](https://github.com/Duckuk/ImageDeen/wiki/Usage)
