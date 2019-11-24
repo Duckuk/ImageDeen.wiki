@@ -11,4 +11,4 @@ Or you could simply just drag & drop the image onto the exe file in windows expl
 * TIF (not thoroughly tested)  
 * Theoretically any other file type considered a form of bitmap  
   
-**The encrypted image will always be converted to png**
+**The encoded image will always be converted to png**
