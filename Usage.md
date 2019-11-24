@@ -9,6 +9,6 @@ Or you could simply just drag & drop the image onto the exe file in windows expl
 * DDS (graphical artifacts may occur in decrypted image)  
 * TGA  
 * TIF (not thoroughly tested)  
-* Theoretically any other file type considered a form of bitmap  
+* Theoretically any other file type considered a form of bitmap (except GIF)  
   
 **The encoded image will always be converted to png**
