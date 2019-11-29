@@ -5,10 +5,10 @@ Or you could simply just drag & drop the image onto the exe file in windows expl
 ## Supported File Types  
 * BMP  
 * PNG  
-* JPG  
-* DDS (graphical artifacts may occur in decrypted image)  
-* TGA  
-* TIF (not thoroughly tested)  
-* Theoretically any other file type considered a form of bitmap (except GIF)  
-  
+* JPG*  
+* TGA*  
+* TIF (not thoroughly tested)*  
+* Theoretically any other file type considered a form of bitmap (except GIF)*  
+
+_*May require ImageMagick to be in your PATH_  
 **The encoded image will always be converted to png**
