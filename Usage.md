@@ -13,5 +13,5 @@ Or you could just drag & drop the image onto the exe file in windows explorer (i
 _*May require ImageMagick to be in your PATH_  
 **The encoded image will always be converted to png**
 ## Encoding/decoding with a key/password
-Make sure there's a file named "ImageDeenKey.txt" with your desired key/password in the program's working directory.  
+Make sure there's a file named `ImageDeenKey.txt` in the program's working directory with your desired key/password.  
 Encode/decode as normal but answer with 'Y' when it prompts you whether you'd like to use a key or not.
