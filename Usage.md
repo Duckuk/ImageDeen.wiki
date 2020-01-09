@@ -1,16 +1,10 @@
 ## Opening an image
 First argument is the path of the image that will be opened.  
 Example: `ImageDeen.exe "C:\foo\bar.png"`  
-Or you could just drag & drop the image onto the exe file in windows explorer (it's recommended that you first move the image to the same folder as the exe file to avoid file clutter in unwanted places)
+Alternatively you could drag & drop the image onto the exe file in windows explorer (it's recommended that you first move the image to the same folder as the exe file to avoid file clutter in unwanted places)
 ### Supported File Types  
-* BMP  
-* PNG  
-* JPG*  
-* TGA*  
-* TIF (not thoroughly tested)*  
-* Theoretically any other file type considered a form of bitmap (except GIF)*  
-
-_*May require ImageMagick to be in your PATH_  
+See [Files IO in CImg](http://cimg.eu/reference/group__cimg__files__io.html)  
+_ImageMagick not required for PNG support as it is configured to use libpng_  
 **The encoded image will always be converted to png**
 ## Encoding/decoding with a key/password
 Make sure there's a file named `ImageDeenKey.txt` in the program's working directory with your desired key/password.  
