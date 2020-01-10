@@ -8,5 +8,5 @@ _ImageMagick not required for PNG support as CImg is configured to use libpng he
 **The encoded image will always be converted to png**
 ## Encoding/decoding with a key/password
 * Make sure there's a file named `ImageDeenKey.txt` in the program's working directory with your desired key/password.  
-There **must** be a trailing newline after your key/password.
+_The absence of a trailing newline will disable the prompt and cause all newly encoded images to be unkeyed_
 * Encode/decode as normal but answer with 'Y' when it prompts you whether you'd like to use a key or not.  
